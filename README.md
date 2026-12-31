@@ -85,11 +85,10 @@ O protótipo no Figma é a versão mais completa do projeto. Durante o hackathon
 | [FrontConecTur](https://github.com/KauanLeonel/FrontConecTur) | HTML, CSS e JavaScript | Login integrado à API; a tela inicial usa dados fixos |
 | [BackConecTur](https://github.com/KauanLeonel/BackConecTur) | Node.js, Express, Prisma e MySQL | API em desenvolvimento, com o banco modelado |
 
-**Próximos passos previstos:** concluir a integração entre front e API, migrar a interface para React Native e integrar as APIs do Instagram e do Google Maps.
 
 ## Equipe Juqueriquerê
 
-- [**Arthur de Morais Marques**](https://www.linkedin.com/in/arthur-de-morais-marques-222308306): frontend, apoio no banco de dados e documentação
+- [**Arthur de Morais Marques**](https://www.linkedin.com/in/arthur-de-morais-marques-222308306)
 - [Daniel Patrick de Morais](https://www.linkedin.com/in/daniel-patrick-de-morais)
 - [Emilly Samara Vieira Santana](https://www.linkedin.com/in/emillysvsantana)
 - [Kauan Edson Leonel Lira](https://br.linkedin.com/in/kauan-leonel-3212112bb)
